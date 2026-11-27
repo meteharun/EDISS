@@ -46,3 +46,7 @@
 	path = UnivAQ/SA/udite-prototype
 	url = https://github.com/Igli333/udite-prototype.git
 	ignore = dirty
+[submodule "Nokia Internship/ml-assisted-access-control"]
+	path = Nokia Internship/ml-assisted-access-control
+	url = https://github.com/meteharun/ml-assisted-access-control.git
+	ignore = dirty

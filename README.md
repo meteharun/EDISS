@@ -11,6 +11,13 @@ Coursework from the Erasmus Mundus Joint Master in Engineering of Data-Intensive
 | [P3](Abo%20Akademi/P3) | Data-Driven Computing Architectures, Machine Learning, Winter School 2025 |
 | [P4](Abo%20Akademi/P4) | Data Intensive Engineering, Edge Computing for ML, Parallel Programming, Summer Internship |
 
+## Summer Internship at Nokia
+
+| | |
+|--|--|
+| Code | [ML-assisted access control](https://github.com/meteharun/ml-assisted-access-control) |
+| Papers | [ML assisted access control](Nokia%20Internship/ML%20assisted%20access%20control.pdf), [More Than Meets The Eye](Nokia%20Internship/More%20Than%20Meets%20The%20Eye.pdf) |
+
 ## University of L'Aquila — Year 2
 
 | Course | Contents |
