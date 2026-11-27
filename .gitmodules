@@ -30,3 +30,19 @@
 	path = Abo Akademi/P4/Parallel/assignment3/Homework-3
 	url = https://github.com/meteharun/Homework-3.git
 	ignore = dirty
+[submodule "UnivAQ/SE4IOT/smarthouse"]
+	path = UnivAQ/SE4IOT/smarthouse
+	url = https://github.com/phuc-tr/smarthouse.git
+	ignore = dirty
+[submodule "UnivAQ/MDE/vending-machine"]
+	path = UnivAQ/MDE/vending-machine
+	url = https://github.com/phuc-tr/vending-machine.git
+	ignore = dirty
+[submodule "UnivAQ/ML4SE/llm-code-memorization"]
+	path = UnivAQ/ML4SE/llm-code-memorization
+	url = https://github.com/Igli333/llm-code-memorization.git
+	ignore = dirty
+[submodule "UnivAQ/SA/udite-prototype"]
+	path = UnivAQ/SA/udite-prototype
+	url = https://github.com/Igli333/udite-prototype.git
+	ignore = dirty

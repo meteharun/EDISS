@@ -21,3 +21,6 @@ __pycache__/
 venv/
 .venv/
 .ipynb_checkpoints/
+
+# Kept locally only
+UnivAQ/SA/one-slide.pdf

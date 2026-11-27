@@ -16,18 +16,13 @@ Coursework from the Erasmus Mundus Joint Master in Engineering of Data-Intensive
 | Course | Contents |
 |--------|----------|
 | [AIS](UnivAQ/AIS) | [LiteReviewer](https://github.com/meteharun/LiteReviewer): SLM-based code review bot for GitHub PRs |
-| [MDE](UnivAQ/MDE) | Model-Driven Engineering |
-| [ML4SE](UnivAQ/ML4SE) | Machine Learning for Software Engineering |
-| [SA](UnivAQ/SA) | Software Architecture |
+| [MDE](UnivAQ/MDE) | Model-Driven Engineering: [Vending Machine](https://github.com/phuc-tr/vending-machine) |
+| [ML4SE](UnivAQ/ML4SE) | Machine Learning for Software Engineering: [LLM Code Memorization](https://github.com/Igli333/llm-code-memorization) |
+| [SA](UnivAQ/SA) | Software Architecture: [UDITE Prototype](https://github.com/Igli333/udite-prototype) |
 | [SE4AS](UnivAQ/SE4AS) | [Autonomous Delivery Robot](https://github.com/meteharun/Autonomous-Delivery-Robot): self-adaptive system |
-| [SE4IOT](UnivAQ/SE4IOT) | Software Engineering for IoT: Smart Home IoT System |
+| [SE4IOT](UnivAQ/SE4IOT) | Software Engineering for IoT: [Smart Home IoT System](https://github.com/phuc-tr/smarthouse) |
 | [Thesis](UnivAQ/Thesis) | [Overhead-aware RL task allocation](https://github.com/meteharun/overhead-aware-rl-task-allocation) |
-| [Winter School 2026](UnivAQ/Winter%20School%202026) | |
 
-Project code lives in its own repository and is linked here as a git submodule. Clone everything with:
-
-```bash
-git clone --recurse-submodules https://github.com/meteharun/EDISS.git
-```
+Project code lives in its own repository and is linked here as a git submodule.
 
 Large raw datasets and video recordings are not included.
