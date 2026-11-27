@@ -1,0 +1,23 @@
+# Videos
+*.mp4
+*.mov
+*.mkv
+
+# Files over GitHub's 100 MB limit / bulky raw data
+Abo Akademi/P1/Cloud Computing/assignment4/results/apache_log_UTF8.txt
+Abo Akademi/P1/Cloud Computing/assignment4/results/fiwiki-latest-pages-articles_preprocessed.txt
+Abo Akademi/P3/Machine Learning/MP1/rawdata/
+Abo Akademi/P3/Machine Learning/Lab3/*.zip
+Abo Akademi/P4/Parallel/project/Project Presentation.zip
+
+# Personal documents
+Abo Akademi/P4/summer internship/EDISS_Learning_Agreement_*signed*.pdf
+
+# Office lock files, OS and tool junk
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+venv/
+.venv/
+.ipynb_checkpoints/

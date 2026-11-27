@@ -1,0 +1,37 @@
+[submodule "UnivAQ/AIS/LiteReviewer"]
+	path = UnivAQ/AIS/LiteReviewer
+	url = https://github.com/meteharun/LiteReviewer.git
+	ignore = dirty
+[submodule "UnivAQ/SE4AS/Autonomous-Delivery-Robot"]
+	path = UnivAQ/SE4AS/Autonomous-Delivery-Robot
+	url = https://github.com/meteharun/Autonomous-Delivery-Robot.git
+	ignore = dirty
+[submodule "UnivAQ/Thesis/overhead-aware-rl-task-allocation"]
+	path = UnivAQ/Thesis/overhead-aware-rl-task-allocation
+	url = https://github.com/meteharun/overhead-aware-rl-task-allocation.git
+	ignore = dirty
+[submodule "Abo Akademi/P3/Winter School 2025/ppe-detection-solution"]
+	path = Abo Akademi/P3/Winter School 2025/ppe-detection-solution
+	url = https://github.com/Igli333/ppe-detection-solution.git
+[submodule "Abo Akademi/P4/Edge/project"]
+	path = Abo Akademi/P4/Edge/project
+	url = https://github.com/it-teaching-abo-akademi/edge-computing-for-ml-2025-meteharun.git
+[submodule "Abo Akademi/P4/Parallel/assignment1/Homework-1"]
+	path = Abo Akademi/P4/Parallel/assignment1/Homework-1
+	url = https://github.com/meteharun/Homework-1.git
+[submodule "Abo Akademi/P4/Parallel/assignment2/Homework-2"]
+	path = Abo Akademi/P4/Parallel/assignment2/Homework-2
+	url = https://github.com/meteharun/Homework-2.git
+[submodule "Abo Akademi/P4/Parallel/assignment3/Homework-3"]
+	path = Abo Akademi/P4/Parallel/assignment3/Homework-3
+	url = https://github.com/meteharun/Homework-3.git
+[submodule "Akademi/P3/Winter School 2025/ppe-detection-solution.path Abo Akademi/P3/Winter School 2025/ppe-detection-solution"]
+	ignore = dirty
+[submodule "Akademi/P4/Edge/project.path Abo Akademi/P4/Edge/project"]
+	ignore = dirty
+[submodule "Akademi/P4/Parallel/assignment1/Homework-1.path Abo Akademi/P4/Parallel/assignment1/Homework-1"]
+	ignore = dirty
+[submodule "Akademi/P4/Parallel/assignment2/Homework-2.path Abo Akademi/P4/Parallel/assignment2/Homework-2"]
+	ignore = dirty
+[submodule "Akademi/P4/Parallel/assignment3/Homework-3.path Abo Akademi/P4/Parallel/assignment3/Homework-3"]
+	ignore = dirty
